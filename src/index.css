@@ -1,0 +1,20 @@
+/* index.css atau app.css */
+@import "tailwindcss"; /* di v4, cukup import saja, config otomatis detect */
+
+@layer components {
+  .card {
+    @apply bg-white p-6 rounded-2xl shadow-lg w-full max-w-md;
+  }
+  .card-header {
+    @apply text-2xl font-bold mb-4 text-center text-indigo-600;
+  }
+  .input-base {
+    @apply flex-1 border border-gray-300 rounded-lg p-2 focus:ring-2 focus:ring-indigo-400 outline-none;
+  }
+  .btn-primary {
+    @apply bg-indigo-500 text-white px-4 py-2 rounded-lg hover:bg-indigo-600 transition;
+  }
+  .todo-item {
+    @apply p-3 bg-gray-50 rounded-lg border border-indigo-200 flex items-center;
+  }
+}
